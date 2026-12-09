@@ -50,7 +50,19 @@ Software Engineering Student at **FPT University**, interested in building intel
 
 **Explore my work:** https://phanvanquoc.vercel.app/
 
+## Featured Projects
 
+### 🩺 DiabeTwin — AI Diabetes Prediction & Research
+Research team member in an FPT University project recognized with the Potential Award at FPT Research Connect 2026.
+Contributed to machine learning modeling, SHAP explainability, medical RAG, and web prototype development.
+
+### 🧠 Memory Makers — AI Learning Platform
+Co-Founder & CTO. Led system architecture, full-stack development, and AI-powered learning features.
+
+### 🤖 AI / ML / RAG
+Building intelligent applications with machine learning, retrieval-augmented generation (RAG), explainable AI, and full-stack integration.
+
+🌐 [Portfolio](https://phanvanquoc.vercel.app/)
 
 <div align="center">
 
